@@ -1,0 +1,54 @@
+{
+  "estudiantes": [
+    {
+      "id": "7778002c-5a6c-40eb-8a46-f3b4dd760e0b",
+      "identificacion": "E01",
+      "nombre": "Ana",
+      "edad": 18,
+      "instrumentoPrincipal": "Piano",
+      "nivel": "basico",
+      "fechaIngreso": "2024-01-01"
+    }
+  ],
+  "profesores": [
+    {
+      "id": "7704a2fd-7821-4882-84a9-86badf2b85b4",
+      "identificacion": "P001",
+      "nombre": "Profe",
+      "instrumentosQueEnsena": [
+        "Piano"
+      ],
+      "anosExperiencia": 5,
+      "horarioDisponibilidad": "Lunes"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "2c6bd899-d794-4d89-bbc2-b3a25d87b3c6",
+      "codigo": "C01",
+      "nombre": "Piano I",
+      "instrumento": "Piano",
+      "nivel": "basico",
+      "profesorId": "7704a2fd-7821-4882-84a9-86badf2b85b4",
+      "horario": "Lunes 9am",
+      "cupoMaximo": 10,
+      "estudiantesInscritos": [
+        "7778002c-5a6c-40eb-8a46-f3b4dd760e0b"
+      ]
+    }
+  ],
+  "calificaciones": [
+    {
+      "id": "fcd0d616-d260-4942-91b3-49848d0f6b8f",
+      "estudianteId": "7778002c-5a6c-40eb-8a46-f3b4dd760e0b",
+      "cursoId": "2c6bd899-d794-4d89-bbc2-b3a25d87b3c6",
+      "periodo": "2024-1",
+      "notaTeorica": 4,
+      "notaPractica": 4.5,
+      "notaFinal": 4.3,
+      "aprobado": true,
+      "observaciones": "",
+      "fechaRegistro": "2026-06-10T22:10:47.671Z"
+    }
+  ]
+}
